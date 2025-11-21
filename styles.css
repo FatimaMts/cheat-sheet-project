@@ -1,0 +1,30 @@
+h1 {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: #418c9f;
+  text-align: center;
+}
+
+h3 {
+  font-family: monospace;
+  font-size: 25px;
+  text-align: center;
+  background-color: #f4f56e;
+}
+
+table {
+  font-family: sans-serif;
+  text-align: center;
+  width: 750px;
+  background-color: #72e8e1;
+  line-height: 0.25in;
+}
+
+th {
+  text-align: center;
+  background-color: #58b3d3;
+}
+
+table, th, td {
+    border: 4px groove, #418c9f;
+    border-collapse: collapse;
+}
